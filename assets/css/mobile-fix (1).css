@@ -1,0 +1,115 @@
+/* mobile-fix.css : link this AFTER responsive.css */
+
+*, *::before, *::after { box-sizing: border-box; }
+body { overflow-x: hidden; }
+.drake-main img { max-width: 100%; height: auto; }
+.drake-main h1, .drake-main h3 { overflow-wrap: anywhere; }
+
+/* Desktop: show only the fixed sidebar */
+@media (min-width: 1366px) {
+    #smooth-content > .left-sidebar { display: none !important; }
+}
+
+/* Large screens */
+@media (min-width: 1600px) {
+    .content-width { max-width: 860px !important; }
+}
+
+/* Tablets and phones */
+@media (max-width: 1199.98px) {
+    body > .left-sidebar { display: none !important; }
+
+    #smooth-content > .left-sidebar {
+        display: block !important;
+        position: static !important;
+        width: calc(100% - 32px) !important;
+        max-width: 480px;
+        height: auto !important;
+        margin: 80px auto 24px !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .drake-main {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .custom-container {
+        width: 100% !important;
+        max-width: 760px !important;
+        margin: 0 auto !important;
+        padding: 0 20px !important;
+    }
+
+    .content-width {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .page-section {
+        height: auto !important;
+        min-height: 0 !important;
+        padding-top: 56px !important;
+        padding-bottom: 56px !important;
+    }
+
+    .section-header h1 {
+        font-size: clamp(28px, 6vw, 48px) !important;
+        line-height: 1.2 !important;
+    }
+
+    .section-header h1 br { display: none; }
+
+    /* 3 skills / logos per row */
+    .skills > div,
+    .clients-logos .row > div {
+        flex: 0 0 33.333% !important;
+        max-width: 33.333% !important;
+    }
+}
+
+/* Phones */
+@media (max-width: 767.98px) {
+    .skills > div,
+    .clients-logos .row > div {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+
+    .facts { flex-direction: column; gap: 20px; }
+    .facts .left, .facts .right { width: 100% !important; margin: 0 !important; }
+
+    .go-to-project-btn {
+        position: relative !important;
+        display: inline-block;
+        max-width: 120px;
+        margin: 16px 0;
+        inset: auto !important;
+    }
+
+    .services-items { grid-template-columns: 1fr !important; }
+    .service-item { width: 100% !important; }
+
+    .resume-timeline, .resume-timeline .item { max-width: 100%; }
+    .resume-timeline .item .date {
+        position: static !important;
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+    .pricing-table, .testimonial-item-inner { padding: 24px !important; }
+    .pricing-table .top { flex-direction: column; gap: 8px; }
+    .pricing-table .top p { text-align: left !important; }
+
+    /* 16px stops iPhones from zooming into inputs */
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 16px !important;
+    }
+}

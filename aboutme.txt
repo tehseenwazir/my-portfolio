@@ -1,0 +1,15 @@
+My name is Tehseen
+Logo: T&W
+replaced: 'Framer Designer & Developer' with "Frontend Designer & Developer"
+image: assets/image/me.jpg
+my education:Matriculation - baltistan public schoool & collage</p>
+            2- intermediate - Mid-city collage skardu
+            3- Computer Science - Basic computer knowledge
+            4- web development - frontend development
+            6- HTML - Website Structure
+            7- bootstrub - Responsive Website Design 
+            8 - CSS - Website styling 
+            9- VS code - Code Editor 
+email:wazir2133@gmail.com
+address:gilgit baltistan pakistan.
+            
